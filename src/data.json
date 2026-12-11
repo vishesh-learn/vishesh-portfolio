@@ -1,0 +1,557 @@
+{
+    "name": {
+        "firstName": "Vishesh",
+        "lastName": "Vishwakarma"
+    },
+    "role": "Full Stack Web & Mobile App Developer",
+    "hero": {
+        "headline": [
+            "Ideas in.",
+            "Apps out."
+        ],
+        "subline": "Vishesh Vishwakarma · Full Stack Web & Mobile Developer",
+        "stats": [
+            {
+                "value": "20+",
+                "label": "production apps"
+            },
+            {
+                "value": "15+",
+                "label": "happy clients"
+            },
+            {
+                "value": "5+",
+                "label": "years shipping"
+            }
+        ]
+    },
+    "contact": {
+        "address": "Naigaon, Vasai-Virar, Maharashtra, India",
+        "email": "vishesh.learn@gmail.com",
+        "phone": "+91 7768801141"
+    },
+    "links": [
+        {
+            "label": "GitHub",
+            "value": "github.com/vishesh-learn"
+        },
+        {
+            "label": "LinkedIn",
+            "value": "linkedin.com/in/visheshvishwakarma"
+        }
+    ],
+    "resume": "resume.pdf",
+    "professionalSummary": "Full Stack Web & Mobile App Developer with 5+ years of professional experience building and deploying 20+ production applications for 15+ clients, most serving 1,000+ users. Strong hands-on expertise in React Native (Expo), React.js, TypeScript, Node.js, Express.js, PostgreSQL, and RESTful API development, with Android and iOS releases through Google Play Console and App Store Connect. Experienced in Redux Toolkit and Context API state management, JWT/OAuth authentication, push notifications (Firebase), third-party and payment integrations (Stripe), AWS (S3, MediaConvert), and CI/CD with GitHub Actions. Turns client requirements into well-scoped, maintainable digital products. Experienced in making technical decisions across platforms, languages, databases, integrations, and deployment workflows. Combines hands-on development with clear documentation, practical development standards, risk-aware system design, and structured client communication to improve delivery from discovery through handover. Improved application performance by ~20% and reduced development or deployment time by ~30%. Leverages AI tools and APIs to build smarter features, accelerate development, and improve code quality.",
+    "skills": [
+        {
+            "category": "Mobile Development",
+            "items": [
+                [
+                    "React Native",
+                    "Expo",
+                    "Expo SDK",
+                    "EAS Build",
+                    "EAS Submit",
+                    "Expo Router"
+                ],
+                [
+                    "Flutter"
+                ],
+                [
+                    "Push Notifications",
+                    "Firebase",
+                    "Deep Linking"
+                ],
+                [
+                    "Android & iOS Builds and Deployments"
+                ]
+            ]
+        },
+        {
+            "category": "Frontend",
+            "items": [
+                [
+                    "JavaScript (ES6+)",
+                    "TypeScript",
+                    "HTML",
+                    "CSS"
+                ],
+                [
+                    "React.js",
+                    "React Hooks",
+                    "Redux",
+                    "Redux Toolkit",
+                    "Context API",
+                    "Next.js",
+                    "Solid.js"
+                ],
+                [
+                    "Tailwind",
+                    "Bootstrap",
+                    "SCSS",
+                    "jQuery"
+                ]
+            ]
+        },
+        {
+            "category": "Backend",
+            "items": [
+                [
+                    "Node.js",
+                    "Express.js"
+                ],
+                [
+                    "RESTful API Design & Development",
+                    "Authentication & Authorization (JWT, OAuth)",
+                    "Third-Party & Payment Integrations"
+                ],
+                [
+                    "PHP"
+                ]
+            ]
+        },
+        {
+            "category": "Database",
+            "items": [
+                [
+                    "PostgreSQL"
+                ],
+                [
+                    "MongoDB",
+                    "Mongoose"
+                ],
+                [
+                    "MySQL",
+                    "MariaDB",
+                    "SQL",
+                    "Relational Database Design"
+                ]
+            ]
+        },
+        {
+            "category": "CMS & Platforms",
+            "items": [
+                [
+                    "Wix (Editor, Studio, Velo)"
+                ],
+                [
+                    "WordPress"
+                ]
+            ]
+        },
+        {
+            "category": "Cloud & Integrations",
+            "items": [
+                [
+                    "AWS (S3, MediaConvert, Transcribe)"
+                ],
+                [
+                    "Stripe",
+                    "RevenueCat"
+                ],
+                [
+                    "REST APIs"
+                ]
+            ]
+        },
+        {
+            "category": "Tools & Deployment",
+            "items": [
+                [
+                    "Git",
+                    "GitHub",
+                    "GitHub Actions (CI/CD)"
+                ],
+                [
+                    "Visual Studio Code"
+                ],
+                [
+                    "Android Studio"
+                ],
+                [
+                    "Vercel",
+                    "Netlify"
+                ],
+                [
+                    "Google Play Console (Android)"
+                ],
+                [
+                    "App Store Connect (iOS)"
+                ]
+            ]
+        },
+        {
+            "category": "Technical Leadership & Delivery",
+            "items": [
+                [
+                    "Technical Strategy & Stack Selection"
+                ],
+                [
+                    "Project Scoping, Estimates & Client Plans"
+                ],
+                [
+                    "Documentation, Handover & SOPs"
+                ],
+                [
+                    "Team Coordination, Quality & Risk Reduction"
+                ]
+            ]
+        },
+        {
+            "category": "Office tools",
+            "items": [
+                [
+                    "MS PowerPoint",
+                    "Google Slides"
+                ],
+                [
+                    "MS Excel",
+                    "Google Sheets"
+                ]
+            ]
+        },
+        {
+            "category": "Additional Programming Languages",
+            "items": [
+                [
+                    "C",
+                    "C++",
+                    "Java",
+                    "Python",
+                    "Dart"
+                ]
+            ]
+        },
+        {
+            "category": "Languages",
+            "items": [
+                [
+                    "English",
+                    "Hindi"
+                ]
+            ]
+        }
+    ],
+    "workHistory": [
+        {
+            "jobTitle": "Full Stack Developer",
+            "companyName": "Bluehance360 LLP",
+            "jobLocation": "Mumbai, Maharashtra",
+            "dates": {
+                "from": "March 2023",
+                "to": "August 2026"
+            },
+            "description": [
+                "Built and maintained cross-platform Android and iOS apps using React Native, Expo SDK, Expo Router, and TypeScript, with reusable components and scalable architecture.",
+                "Managed app state with Redux Toolkit and Context API, and integrated REST APIs, third-party services (Stripe, RevenueCat, AWS), Firebase push notifications, and deep linking.",
+                "Managed Android and iOS builds, releases, and deployments through Expo (EAS), Google Play Console, and App Store Connect.",
+                "Developed responsive React.js web apps and admin panels with Redux Toolkit, React Hooks, and Tailwind CSS.",
+                "Developed RESTful APIs with Node.js, Express.js, and MongoDB (Mongoose), including JWT/OAuth authentication, role-based authorization, and payment integrations.",
+                "Designed and managed relational schemas (PostgreSQL, MariaDB) and optimized SQL queries for custom authentication and school management systems.",
+                "Built AWS-based media pipelines (S3, MediaConvert, Transcribe) for automated HLS streaming, integrated with backend APIs.",
+                "Set up CI/CD with GitHub Actions and deployed web, mobile, and backend services across Vercel, AWS, and app stores.",
+                "Improved application performance, stability, and maintainability through modular code, debugging, and production issue resolution.",
+                "Developed and maintained client-facing web applications using Wix Velo, JavaScript, and custom backend logic.",
+                "Worked directly with clients to gather requirements, define scope, and turn needs into clear build plans.",
+                "Advised clients and team on platforms, databases, and implementation approaches, including secure MongoDB data handling and backup and recovery planning.",
+                "Created technical documentation, including requirements, setup guides, and handover notes."
+            ]
+        },
+        {
+            "jobTitle": "Web Developer",
+            "companyName": "Mitr Learning & Media Pvt. Ltd.",
+            "jobLocation": "Mumbai, Maharashtra",
+            "dates": {
+                "from": "May 2021",
+                "to": "March 2023"
+            },
+            "description": [
+                "Worked on production web applications, supporting content integration, configuration, and customization using templates and GUI-based tools.",
+                "Made HTML and JavaScript updates and modified existing React.js components.",
+                "Customized application behavior and content through JSON configuration files.",
+                "Collaborated with team members using task tracking and timelines to meet delivery deadlines.",
+                "Supported team workflows through clear progress updates, coordination, and documentation."
+            ]
+        }
+    ],
+    "projects": [
+        {
+            "title": "DotBox - Browser & Android Game (Personal Project)",
+            "name": "DotBox",
+            "slug": "dotbox",
+            "tagline": "Browser and Android game",
+            "cover": "white",
+            "highlights": [
+                "JavaScript",
+                "SVG"
+            ],
+            "description": "Designed and developed a browser-based implementation of the classic Dots and Boxes game featuring complex game logic, mathematical algorithms, responsive UI, custom animations, and configurable gameplay. Deployed as both a web application and Android app.",
+            "used": [
+                "HTML",
+                "CSS",
+                "JavaScript",
+                "SVG",
+                "Java (Android)"
+            ],
+            "links": [
+                {
+                    "label": "Web",
+                    "value": "dotbox-web-vishesh-learn.vercel.app"
+                },
+                {
+                    "label": "Android App",
+                    "value": "play.google.com/store/apps/details?id=com.vishesh.dotbox"
+                }
+            ],
+            "type": "custom"
+        },
+        {
+            "title": "Ozzy School - School Management & Learning Platform",
+            "name": "Ozzy School",
+            "slug": "ozzy-school",
+            "tagline": "School management platform",
+            "cover": "black",
+            "highlights": [
+                "Node.js",
+                "MariaDB"
+            ],
+            "description": "Built a custom authentication system with email/password login, OTP-based password reset, session-based access control, and role-based content delivery, alongside the public website. Backend REST APIs on Node.js, Express, and TypeScript with a MariaDB relational database.",
+            "used": [
+                "React.js",
+                "SCSS",
+                "Node.js",
+                "Express.js",
+                "TypeScript",
+                "MariaDB",
+                "SQL",
+                "REST APIs",
+                "GitHub Actions (CI/CD)",
+                "Wix (Editor, Velo)"
+            ],
+            "links": [
+                {
+                    "label": "Website (Wix)",
+                    "value": "ozzy.school"
+                },
+                {
+                    "label": "Login (Custom)",
+                    "value": "login.ozzy.school"
+                }
+            ],
+            "type": "custom"
+        },
+        {
+            "title": "City to City Asia Pacific - Annual Report 2025",
+            "name": "City to City Asia Pacific",
+            "slug": "city-to-city",
+            "tagline": "Annual report site",
+            "cover": "blue",
+            "highlights": [
+                "Next.js",
+                "GSAP"
+            ],
+            "description": "Built a static, cinematic single-page annual report site with scroll-driven choreography, framed editorial photography, interactive financial charts, and a multi-section content flow (hub cities, metrics, programs, and a regional calendar) driven by typed, structured content.",
+            "used": [
+                "Next.js",
+                "React.js",
+                "TypeScript",
+                "GSAP (ScrollTrigger)",
+                "Lenis",
+                "Recharts"
+            ],
+            "links": [
+                {
+                    "label": "Web",
+                    "value": "city-to-city-annual-report-2025.citytocityasiapacific.com"
+                }
+            ],
+            "type": "custom"
+        },
+        {
+            "title": "Typeify - Typing Speed Test",
+            "name": "Typeify",
+            "slug": "typeify",
+            "tagline": "Typing speed test",
+            "cover": "black",
+            "highlights": [
+                "Wix Velo",
+                "JavaScript"
+            ],
+            "description": "Interactive typing speed test tool with real-time performance metrics and custom app development and integration.",
+            "used": [
+                "Wix (Editor, Velo)",
+                "HTML",
+                "CSS",
+                "JavaScript"
+            ],
+            "links": [
+                {
+                    "label": "Web",
+                    "value": "typeify.co.uk/professional-speed-test"
+                }
+            ],
+            "type": "wix"
+        },
+        {
+            "title": "Hagah",
+            "name": "Hagah",
+            "slug": "hagah",
+            "tagline": "Mobile app and backend",
+            "cover": "pink",
+            "highlights": [
+                "React Native",
+                "AWS"
+            ],
+            "description": "Maintained and enhanced a meditation platform across the React Native (Expo) mobile app, React.js admin panel, and Node.js/Express.js REST backend, implementing authentication, premium audio streaming, downloadable audio, playlists, UI/UX improvements, and an AWS-based HLS streaming pipeline that automatically converts uploaded tracks for adaptive playback.",
+            "used": [
+                "React Native (Expo)",
+                "React.js",
+                "TypeScript",
+                "Node.js",
+                "Express.js",
+                "REST APIs",
+                "MongoDB",
+                "Mongoose",
+                "AWS (S3, MediaConvert)",
+                "i18next"
+            ],
+            "links": [
+                {
+                    "label": "Play Store",
+                    "value": "play.google.com/store/apps/details?id=com.hagah.meditation"
+                },
+                {
+                    "label": "App Store",
+                    "value": "apps.apple.com/in/app/hagah/id6749614838"
+                }
+            ],
+            "type": "custom"
+        },
+        {
+            "title": "Pastors University",
+            "name": "Pastors University",
+            "slug": "pastors-university",
+            "tagline": "Web and mobile learning platform",
+            "cover": "blue",
+            "highlights": [
+                "React.js",
+                "Stripe"
+            ],
+            "description": "Built and maintained the React.js web app, React Native (Expo) mobile app, and admin tooling for a pastoral leadership platform, including course access, Stripe payments, multilingual content, media workflows, and an AWS-based automated HLS media pipeline integrated with Node.js/Express.js REST APIs.",
+            "used": [
+                "React Native (Expo)",
+                "React.js",
+                "Vite",
+                "Redux Toolkit",
+                "Tailwind CSS",
+                "Node.js",
+                "Express.js",
+                "REST APIs",
+                "MongoDB",
+                "Mongoose",
+                "Stripe",
+                "AWS (S3, MediaConvert)",
+                "i18next"
+            ],
+            "links": [
+                {
+                    "label": "Web",
+                    "value": "learning.pastorsuniversity.org"
+                },
+                {
+                    "label": "Play Store",
+                    "value": "play.google.com/store/apps/details?id=org.pastorsuniversity.learning"
+                },
+                {
+                    "label": "App Store",
+                    "value": "apps.apple.com/us/app/pastors-university/id6751183536"
+                }
+            ],
+            "type": "custom"
+        },
+        {
+            "title": "Go Make Disciples (CPI)",
+            "name": "Go Make Disciples",
+            "slug": "go-make-disciples",
+            "tagline": "Streaming and learning platform",
+            "cover": "white",
+            "highlights": [
+                "Next.js",
+                "RevenueCat"
+            ],
+            "description": "Built and maintained a faith-based streaming and learning platform spanning React Native (Expo) mobile, Next.js web, and admin applications, implementing subscription-based access (RevenueCat, Stripe) to courses, books, and streaming content, an admin book management system, multilingual support, and an AWS-based automated HLS media pipeline integrated with Node.js/Express.js REST APIs.",
+            "used": [
+                "React Native (Expo)",
+                "React.js",
+                "Next.js",
+                "Redux Toolkit",
+                "Tailwind CSS",
+                "Node.js",
+                "Express.js",
+                "REST APIs",
+                "MongoDB",
+                "Mongoose",
+                "RevenueCat",
+                "Stripe",
+                "AWS (S3, MediaConvert, Transcribe)",
+                "i18next"
+            ],
+            "links": [
+                {
+                    "label": "Website",
+                    "value": "gomakedisciples.tv"
+                },
+                {
+                    "label": "Play Store",
+                    "value": "play.google.com/store/apps/details?id=tv.gomakedisciples.app"
+                },
+                {
+                    "label": "App Store",
+                    "value": "apps.apple.com/us/app/go-make-disciples/id6762123535"
+                }
+            ],
+            "type": "custom"
+        },
+        {
+            "title": "The Mindset IQ",
+            "name": "The Mindset IQ",
+            "slug": "the-mindset-iq",
+            "tagline": "Assessment platform",
+            "cover": "pink",
+            "highlights": [
+                "Wix Velo",
+                "PDF reports"
+            ],
+            "description": "Developed a highly configurable assessment platform featuring custom questionnaire generation, role-based dashboards, subscription-aware business rules, automated candidate workflows, dynamic result calculation, and branded PDF report generation driven by admin-defined configurations.",
+            "used": [
+                "Wix (Editor, Velo)",
+                "HTML",
+                "CSS",
+                "JavaScript"
+            ],
+            "links": [
+                {
+                    "label": "Web",
+                    "value": "themindsetiq.com"
+                }
+            ],
+            "type": "wix"
+        }
+    ],
+    "qualifications": [
+        {
+            "organisation": "St. Gonsalo Garcia College",
+            "location": "Maharashtra, India",
+            "title": "BSc IT",
+            "score": "",
+            "note": "Partial"
+        },
+        {
+            "organisation": "Girija Mhatre Junior College",
+            "location": "Maharashtra, India",
+            "title": "Higher Secondary School Certificate",
+            "score": "",
+            "note": ""
+        }
+    ]
+}

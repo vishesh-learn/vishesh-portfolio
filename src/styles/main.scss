@@ -1,0 +1,600 @@
+@use "sass:list";
+
+// Bold & colorful: tokens
+$yellow: #ffd60a;
+$pink: #ff7aa8;
+$blue: #8fd3ff;
+$ink: #111;
+$muted: #444;
+$font: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+$bp-sm: 720px;
+
+@mixin sm {
+  @media (max-width: $bp-sm) {
+    @content;
+  }
+}
+
+@mixin pop($radius: 16px, $offset: 5px) {
+  background: #fff;
+  border: 2px solid $ink;
+  border-radius: $radius;
+  box-shadow: $offset $offset 0 $ink;
+}
+
+// Base
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: $yellow;
+  color: $ink;
+  font-family: $font;
+  line-height: 1.4;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+address {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+address {
+  font-style: normal;
+}
+
+h2 {
+  font-size: 48px;
+  letter-spacing: -0.02em;
+}
+
+:focus-visible {
+  outline: 3px solid $ink;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition: none !important;
+  }
+}
+
+// Layout
+.wrap {
+  max-width: 1120px;
+  margin-inline: auto;
+  padding-inline: 32px;
+}
+
+.section {
+  padding-block: 80px 88px;
+}
+
+.band {
+  background: #fff;
+  border-block: 2px solid $ink;
+}
+
+// Buttons and chips
+.btn {
+  display: inline-block;
+  background: $ink;
+  color: $yellow;
+  border: 2px solid $ink;
+  border-radius: 999px;
+  padding: 12px 22px;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+
+  &:hover {
+    background: $pink;
+    color: $ink;
+  }
+
+  &:active {
+    transform: translateY(1px);
+  }
+
+  &--light {
+    background: #fff;
+    color: $ink;
+  }
+}
+
+.chip {
+  display: inline-block;
+  background: #fff;
+  border: 2px solid $ink;
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 13px;
+  font-weight: 500;
+
+  &--pink {
+    background: $pink;
+  }
+
+  &--blue {
+    background: $blue;
+  }
+}
+
+.box {
+  @include pop;
+  padding: 20px 22px;
+}
+
+// Nav
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  min-height: 88px;
+
+  &__logo {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+  }
+
+  &__links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    font-weight: 500;
+
+    a:not(.btn) {
+      text-decoration: none;
+    }
+  }
+}
+
+// Hero
+.hero {
+  padding-block: 48px 88px;
+
+  &__title {
+    font-size: clamp(56px, 7.5vw, 96px);
+    line-height: 0.97;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+  }
+
+  &__hl {
+    background: $pink;
+    padding-inline: 14px;
+    border-radius: 12px;
+  }
+
+  &__sub {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: 500;
+  }
+
+  &__stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 40px;
+  }
+}
+
+.stat {
+  flex: 1;
+  min-width: 200px;
+  border: 2px solid $ink;
+  border-radius: 14px;
+  box-shadow: 4px 4px 0 $ink;
+  padding: 18px 22px;
+
+  &:nth-child(1) {
+    background: $pink;
+  }
+
+  &:nth-child(2) {
+    background: #fff;
+  }
+
+  &:nth-child(3) {
+    background: $blue;
+  }
+
+  &__value {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  &__label {
+    margin-top: 6px;
+    font-size: 16px;
+    font-weight: 500;
+  }
+}
+
+// Work
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 28px;
+  align-items: start;
+  margin-top: 36px;
+}
+
+.card {
+  @include pop;
+  display: block;
+  overflow: hidden;
+  text-decoration: none;
+  transition:
+    transform 0.15s,
+    box-shadow 0.15s;
+
+  &:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 7px 7px 0 $ink;
+  }
+
+  &__img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-bottom: 2px solid $ink;
+  }
+
+  &__cover {
+    padding: 22px 18px;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+  }
+
+  &__body {
+    padding: 16px 18px;
+  }
+
+  &__tag {
+    font-size: 14px;
+    font-weight: 500;
+    color: $muted;
+  }
+
+  &__chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 10px;
+  }
+}
+
+// Skills
+.skills__row {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 20px;
+  padding-block: 18px;
+  border-top: 2px solid $ink;
+  align-items: start;
+
+  @include sm {
+    grid-template-columns: 1fr;
+  }
+}
+
+.band h2 {
+  margin-bottom: 32px;
+}
+
+.skills__label {
+  font-size: 16px;
+}
+
+.skills__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+// Experience
+.roles {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 32px;
+
+  &__resume {
+    margin-top: 32px;
+  }
+}
+
+.role {
+  &__title {
+    margin-top: 12px;
+    font-size: 28px;
+  }
+
+  &__org {
+    margin-top: 2px;
+    color: $muted;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 16px;
+    padding-left: 22px;
+    font-size: 16px;
+    line-height: 1.6;
+
+    &[hidden] {
+      display: none;
+    }
+  }
+}
+
+.more {
+  margin-top: 16px;
+  background: $yellow;
+  color: $ink;
+  border: 2px solid $ink;
+  border-radius: 999px;
+  padding: 8px 18px;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+
+  &:hover {
+    background: $pink;
+  }
+
+  &:active {
+    transform: translateY(1px);
+  }
+}
+
+// Contact
+.contact {
+  background: $blue;
+  border-top: 2px solid $ink;
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+
+    @include sm {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__title {
+    font-size: 72px;
+    line-height: 0.95;
+  }
+
+  &__details {
+    margin-top: 28px;
+    font-size: 20px;
+    line-height: 1.7;
+  }
+
+  &__social {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+  }
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  label {
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  &__send {
+    align-self: flex-start;
+  }
+}
+
+.input {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  border: 2px solid $ink;
+  border-radius: 10px;
+  padding: 12px 14px;
+  background: #fff;
+  color: $ink;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+textarea.input {
+  resize: vertical;
+}
+
+// Project detail
+.project {
+  padding-block: 24px 72px;
+
+  &__shot {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: 32px;
+    border: 2px solid $ink;
+    border-radius: 16px;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    margin-top: 56px;
+
+    @include sm {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__text {
+    font-size: 22px;
+    line-height: 1.5;
+  }
+
+  &__h {
+    margin-bottom: 12px;
+    font-size: 16px;
+    letter-spacing: 0;
+
+    &--links {
+      margin-top: 32px;
+    }
+  }
+
+  &__chips,
+  &__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  &__links {
+    gap: 12px;
+  }
+}
+
+.back {
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.pcover {
+  @include pop(24px, 8px);
+  margin-top: 24px;
+  padding: 36px 40px;
+
+  &__tag {
+    font-size: 18px;
+    font-weight: 700;
+  }
+
+  &__title {
+    margin-top: 8px;
+    font-size: clamp(72px, 12vw, 150px);
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+  }
+}
+
+.next {
+  background: #fff;
+  border-block: 2px solid $ink;
+
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding-block: 36px;
+  }
+
+  &__label {
+    font-size: 14px;
+    font-weight: 500;
+    color: $muted;
+  }
+
+  &__name {
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+}
+
+.notfound {
+  &__title {
+    font-size: clamp(40px, 8vw, 72px);
+    letter-spacing: -0.03em;
+  }
+
+  &__text {
+    margin-block: 16px 28px;
+    font-size: 20px;
+  }
+}
+
+// Footer
+.footer {
+  background: $ink;
+  color: $yellow;
+
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-block: 28px;
+    font-size: 15px;
+  }
+
+  &__links {
+    display: flex;
+    gap: 24px;
+  }
+
+  :focus-visible {
+    outline-color: $yellow;
+  }
+}
+
+// Cover colours, declared last so they win over the base card and cover rules
+$covers: (
+  "pink": ($pink, $ink),
+  "blue": ($blue, $ink),
+  "white": (#fff, $ink),
+  "black": ($ink, $yellow),
+);
+
+@each $name, $pair in $covers {
+  .card__cover--#{$name},
+  .pcover--#{$name} {
+    background: list.nth($pair, 1);
+    color: list.nth($pair, 2);
+  }
+}

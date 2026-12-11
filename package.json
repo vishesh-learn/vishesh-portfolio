@@ -1,0 +1,23 @@
+{
+  "name": "vishesh-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio site: SolidJS + TypeScript, content in src/data.json",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@solidjs/router": "^0.15.4",
+    "solid-js": "^1.9.20"
+  },
+  "devDependencies": {
+    "sass": "^1.108.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vite-plugin-solid": "^2.11.17"
+  }
+}

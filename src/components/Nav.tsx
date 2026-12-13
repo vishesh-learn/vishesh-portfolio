@@ -42,10 +42,11 @@ export default function Nav() {
             </A>
           )}
         </For>
-        <A href="/?s=contact" class="btn" onClick={go("contact")}>
+        
+      </nav>
+      <A href="/?s=contact" class="btn" onClick={go("contact")}>
           Say hello
         </A>
-      </nav>
     </header>
   );
 }

@@ -72,6 +72,7 @@ h2 {
   html {
     scroll-behavior: auto;
   }
+
   * {
     transition: none !important;
   }
@@ -148,13 +149,13 @@ h2 {
 // Nav
 .nav {
   display: flex;
-  justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 12px 28px;
   min-height: 88px;
 
   &__logo {
+    margin-right: auto;
     font-size: 22px;
     font-weight: 700;
     letter-spacing: 0.04em;
@@ -163,13 +164,29 @@ h2 {
 
   &__links {
     display: flex;
-    align-items: center;
-    flex-wrap: wrap;
     gap: 28px;
     font-weight: 500;
 
-    a:not(.btn) {
+    a {
       text-decoration: none;
+    }
+  }
+
+  // Phones: logo and button share the first row, links get their own row below.
+  @include sm {
+    min-height: 0;
+    padding-block: 36px 8px;
+
+    >.btn {
+      order: 2;
+      padding: 8px 16px;
+      font-size: 14px;
+    }
+
+    &__links {
+      order: 3;
+      flex-basis: 100%;
+      gap: 24px;
     }
   }
 }
@@ -592,6 +609,7 @@ $covers: (
 );
 
 @each $name, $pair in $covers {
+
   .card__cover--#{$name},
   .pcover--#{$name} {
     background: list.nth($pair, 1);
